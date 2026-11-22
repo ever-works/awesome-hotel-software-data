@@ -1,0 +1,74 @@
+- id: paid
+  name: "Paid"
+- id: api
+  name: "API"
+- id: property-management
+  name: "Property Management"
+- id: channel-management
+  name: "Channel Management"
+- id: booking-engine
+  name: "Booking Engine"
+- id: cloud-native
+  name: "Cloud-Native"
+- id: payments
+  name: "Payments"
+- id: enterprise
+  name: "Enterprise"
+- id: chain-hotels
+  name: "Chain Hotels"
+- id: small-hotel
+  name: "Small Hotel"
+- id: channel-manager
+  name: "Channel Manager"
+- id: cloud
+  name: "Cloud"
+- id: reporting
+  name: "Reporting"
+- id: api-first
+  name: "API-First"
+- id: independent-hotels
+  name: "Independent Hotels"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: gpl
+  name: "GPL"
+- id: ota-integration
+  name: "OTA Integration"
+- id: distribution
+  name: "Distribution"
+- id: rate-parity
+  name: "Rate Parity"
+- id: direct-bookings
+  name: "Direct Bookings"
+- id: metasearch
+  name: "Metasearch"
+- id: revenue-management
+  name: "Revenue Management"
+- id: pricing-optimization
+  name: "Pricing Optimization"
+- id: forecasting
+  name: "Forecasting"
+- id: pricing
+  name: "Pricing"
+- id: ai-powered
+  name: "AI-Powered"
+- id: vacation-rental
+  name: "Vacation Rental"
+- id: automation
+  name: "Automation"
+- id: website-builder
+  name: "Website Builder"
+- id: accounting
+  name: "Accounting"
+- id: guest-experience
+  name: "Guest Experience"
+- id: digital-check-in
+  name: "Digital Check-In"
+- id: upsell
+  name: "Upsell"
+- id: reputation-management
+  name: "Reputation Management"
+- id: email-marketing
+  name: "Email Marketing"

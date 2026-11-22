@@ -1,0 +1,13 @@
+name: "Cloudbeds"
+description: "Cloudbeds is a cloud-based hospitality management platform offering property management, channel management, and booking engine tools for independent hotels, hostels, and vacation rentals. It operates on a subscription pricing model."
+source_url: "https://www.cloudbeds.com/"
+category: "Hotel PMS"
+tags:
+  - "paid"
+  - "api"
+  - "property-management"
+  - "channel-management"
+  - "booking-engine"
+icon_url: "https://icons.duckduckgo.com/ip3/www.cloudbeds.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.cloudbeds.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-22 03:47"

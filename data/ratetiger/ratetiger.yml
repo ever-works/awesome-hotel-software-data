@@ -1,0 +1,12 @@
+name: "RateTiger"
+description: "RateTiger by eRevMax is a channel manager for hotels to manage rates and inventory across OTAs and direct channels. It offers rate parity, connectivity, and reporting on a subscription basis."
+source_url: "https://www.ratetiger.com/"
+category: "Channel Managers"
+tags:
+  - "paid"
+  - "channel-management"
+  - "rate-parity"
+  - "ota-integration"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ratetiger.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.ratetiger.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-22 03:47"

@@ -1,0 +1,12 @@
+- id: hotel-pms
+  name: "Hotel PMS"
+- id: channel-managers
+  name: "Channel Managers"
+- id: booking-engines
+  name: "Booking Engines"
+- id: revenue-management
+  name: "Revenue Management"
+- id: vacation-rental-software
+  name: "Vacation-Rental Software"
+- id: guest-experience
+  name: "Guest Experience"

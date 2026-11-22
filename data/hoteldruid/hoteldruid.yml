@@ -1,0 +1,12 @@
+name: "HotelDruid"
+description: "HotelDruid is an open-source hotel management system for managing reservations, rooms, and customers. It is self-hosted and released under the GNU General Public License."
+source_url: "https://www.hoteldruid.com/"
+category: "Hotel PMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "property-management"
+  - "gpl"
+icon_url: "https://icons.duckduckgo.com/ip3/www.hoteldruid.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.hoteldruid.com/>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-11-22 03:47"

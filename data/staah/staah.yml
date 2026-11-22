@@ -1,0 +1,12 @@
+name: "STAAH"
+description: "STAAH is a channel manager and channel management solution for hotels and accommodation providers. It enables real-time inventory and rate distribution across online travel agents."
+source_url: "https://www.staah.com/"
+category: "Channel Managers"
+tags:
+  - "paid"
+  - "channel-management"
+  - "ota-integration"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.staah.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.staah.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-22 03:47"

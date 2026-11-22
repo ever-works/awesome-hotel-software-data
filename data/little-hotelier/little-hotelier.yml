@@ -1,0 +1,12 @@
+name: "Little Hotelier"
+description: "Little Hotelier is a property management and booking platform built for small hotels, bed and breakfasts, and inns. It combines front desk, channel manager, and booking engine in a subscription plan."
+source_url: "https://www.littlehotelier.com/"
+category: "Hotel PMS"
+tags:
+  - "paid"
+  - "small-hotel"
+  - "booking-engine"
+  - "channel-manager"
+icon_url: "https://icons.duckduckgo.com/ip3/www.littlehotelier.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.littlehotelier.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-22 03:47"

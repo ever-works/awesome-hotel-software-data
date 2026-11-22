@@ -1,0 +1,13 @@
+name: "Apaleo"
+description: "Apaleo is an API-first, cloud-native property management system for hotels and serviced apartments. It provides a modular platform with open architecture and usage-based subscription pricing."
+source_url: "https://apaleo.com/"
+category: "Hotel PMS"
+tags:
+  - "paid"
+  - "api"
+  - "api-first"
+  - "cloud-native"
+  - "property-management"
+icon_url: "https://icons.duckduckgo.com/ip3/apaleo.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://apaleo.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-22 03:47"
