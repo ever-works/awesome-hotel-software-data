@@ -1,0 +1,13 @@
+name: "FrontDesko"
+description: "FrontDesko is a cloud property management system for independent hotels, guest houses, and hostels. The PMS, booking engine, guest app, and POS are free with unlimited rooms; the channel manager is on paid plans."
+source_url: "https://frontdesko.app/"
+category: "Hotel PMS"
+tags:
+  - "property-management"
+  - "small-hotel"
+  - "independent-hotels"
+  - "booking-engine"
+  - "channel-manager"
+icon_url: "https://icons.duckduckgo.com/ip3/frontdesko.app.ico"
+markdown: "## Pricing\n\nFree plan with unlimited rooms. Paid plans with the channel manager from $35 a month (up to 10 rooms), tax included.\n\n## Links\n\n- Website: <https://frontdesko.app/>\n- Pricing: <https://frontdesko.app/pricing>\n\nLicense: Proprietary.\n"
+updated_at: "2026-12-30 12:00"
