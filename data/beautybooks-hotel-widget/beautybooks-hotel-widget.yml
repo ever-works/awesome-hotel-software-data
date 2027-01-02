@@ -1,0 +1,11 @@
+name: "BeautyBooks Hotel Widget"
+description: "BeautyBooks Hotel Widget is a free embeddable box for hotel websites and guest pages that lists partner beauty salons in the hotel's city, nearest first when the hotel location is set, filtered by the languages guests speak, with online booking on BeautyBooks."
+source_url: "https://beautybooks.net/en/for-hotels/"
+category: "Guest Experience"
+tags:
+  - "guest-experience"
+  - "small-hotel"
+  - "independent-hotels"
+icon_url: "https://icons.duckduckgo.com/ip3/beautybooks.net.ico"
+markdown: "## Pricing\n\nFree. No sign-up; the hotel copies an iframe code from the configurator.\n\n## Details\n\n- Cities today: Baku, Tbilisi, Lisbon, Tashkent, Almaty, Istanbul and Tallinn. Only salons registered on BeautyBooks are shown, and in most cities that list is still small.\n- Widget text in English, Azerbaijani, Russian or Turkish; light or dark.\n- Sets no cookies and collects no guest data; a small \"Powered by BeautyBooks\" link.\n\n## Links\n\n- Website: <https://beautybooks.net/en/for-hotels/>\n\nLicense: Proprietary.\n"
+updated_at: "2027-01-02 00:30"
